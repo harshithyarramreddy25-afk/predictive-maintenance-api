@@ -1,0 +1,21 @@
+{
+  "data": "SYNTHETIC simulated telemetry (not real plant data)",
+  "rows_total": 28800,
+  "machines": 40,
+  "test_rows": 7200,
+  "positive_rate_test": 0.0176,
+  "roc_auc": 0.9731,
+  "pr_auc": 0.3185,
+  "f1_at_0.5": 0.3707,
+  "confusion_matrix": [
+    [
+      6989,
+      84
+    ],
+    [
+      79,
+      48
+    ]
+  ],
+  "split": "by machine (30 train / 10 test) to prevent leakage"
+}
